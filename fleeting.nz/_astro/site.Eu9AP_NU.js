@@ -1,0 +1,1 @@
+var e=`https://pay.eterno.nz`,t=`514004240796-j25ui2m9m4tfb0k46snn85buudi164mm.apps.googleusercontent.com`,n=`nz.eterno.fleeting.web`,r=`https://fleeting.nz/account/`;export{e as i,n,t as r,r as t};
